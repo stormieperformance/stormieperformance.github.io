@@ -213,7 +213,11 @@ footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2rem}
 footer h5{font-family:var(--display);font-weight:400;font-size:1.3rem;letter-spacing:.08em;color:var(--cream);margin-bottom:.7rem}
 footer ul{list-style:none;display:grid;gap:.35rem}
 footer a{text-decoration:none}footer a:hover{color:var(--cream)}
-footer .wrap.credit{display:flex;margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.82rem}
+.built{display:inline-block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;background:linear-gradient(90deg,var(--cream-dim) 0%,var(--cream-dim) 45%,var(--cream) 50%,var(--cream-dim) 55%,var(--cream-dim) 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:builtShimmer 5s linear infinite;transition:filter .3s}
+.built:hover{filter:drop-shadow(0 0 6px rgba(165,166,43,.6));animation-play-state:paused}
+@keyframes builtShimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
+@media (prefers-reduced-motion:reduce){.built{animation:none}}
+footer .wrap.credit{align-items:center;display:flex;margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.82rem}
 
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
 .reveal.in{opacity:1;transform:none}
@@ -475,7 +479,7 @@ footer .wrap.credit{display:flex;margin-top:2.5rem;padding-top:1.5rem;border-top
     <div><h5>Klubben</h5><ul><li><a href="#historia">Historia</a></li><li><a href="#priser">Priser</a></li><li><a href="#schema">Schema</a></li><li><a href="#hitta">Hitta hit</a></li></ul></div>
     <div><h5>Följ oss</h5><ul><li><a href="https://www.instagram.com/slagskeppet/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/Slagskeppet" target="_blank" rel="noopener">Facebook</a></li><li><a href="mailto:info@slagskeppet.com">info@slagskeppet.com</a></li></ul></div>
   </div>
-  <div class="wrap credit"><span>© Slagskeppet</span><span>Webbplats av <a href="https://stormiestudios.com" target="_blank" rel="noopener">Stormie Studios</a></span></div>
+  <div class="wrap credit"><span>© Slagskeppet</span><a class="built" href="https://stormiestudios.com" target="_blank" rel="noopener">Built by Stormie Studios</a></div>
 </footer>
 
 <script>
